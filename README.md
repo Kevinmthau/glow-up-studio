@@ -25,6 +25,14 @@ design spec and first playable prototype scope.
 Android treats the package/application id as the install identity. The display
 label is only the name shown to users.
 
+## Download
+
+Download the latest debug APK from the GitHub release:
+
+<https://github.com/Kevinmthau/glow-up-studio/releases/latest/download/glow-up-studio-debug.apk>
+
+This APK is debug-signed for testing and local installation.
+
 ## Build
 
 ```bash
