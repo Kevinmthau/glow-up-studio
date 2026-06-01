@@ -7,46 +7,75 @@
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <canvas id="touch-canvas"></canvas>
+    <div id="app">
+      <aside id="control-panel" aria-label="Glow Up Studio controls">
+        <header class="brand-block">
+          <p class="eyebrow">Mushka salon</p>
+          <h1>Glow Up Studio</h1>
+          <div id="device-status" class="device-status"></div>
+        </header>
 
-    <aside id="sidebar">
-      <header>
-        <h1>Glow Up Studio</h1>
-        <div id="status"></div>
-      </header>
+        <section class="mode-tabs" aria-label="Mode">
+          <button id="free-mode-btn" type="button">Free Play</button>
+          <button id="challenge-mode-btn" type="button">Challenge</button>
+          <button id="reveal-mode-btn" type="button">Reveal</button>
+        </section>
 
-      <section data-offline-disabled>
-        <h2>Session</h2>
-        <ul id="players"></ul>
-        <div class="row">
-          <button id="add-player-btn">Add player</button>
-          <button id="switcher-btn">Profile switcher</button>
+        <section>
+          <div class="section-title">
+            <h2>Theme</h2>
+            <button id="random-theme-btn" class="small-btn" type="button">New</button>
+          </div>
+          <div id="theme-grid" class="theme-grid"></div>
+        </section>
+
+        <section>
+          <h2>Brush Style</h2>
+          <div id="color-row" class="color-row"></div>
+          <div id="brush-kind-row" class="segmented-row"></div>
+        </section>
+
+        <section>
+          <h2>Actions</h2>
+          <div class="action-grid">
+            <button id="undo-btn" type="button">Undo</button>
+            <button id="cleanup-btn" type="button">Clean Up</button>
+            <button id="reset-btn" type="button">Reset</button>
+            <button id="reveal-btn" type="button">Magic Reveal</button>
+          </div>
+        </section>
+
+        <section>
+          <h2>Mushka Pieces</h2>
+          <div id="piece-grid" class="piece-grid"></div>
+          <p id="binding-status" class="mini-status"></p>
+        </section>
+
+        <section id="snapshot-panel" class="snapshot-panel">
+          <h2>Before / After</h2>
+          <div class="snapshot-row">
+            <figure>
+              <img id="before-image" alt="Before look" />
+              <figcaption>Before</figcaption>
+            </figure>
+            <figure>
+              <img id="after-image" alt="After look" />
+              <figcaption>After</figcaption>
+            </figure>
+          </div>
+        </section>
+      </aside>
+
+      <main id="stage" aria-label="Glow Up Studio play surface">
+        <canvas id="studio-canvas"></canvas>
+        <div id="prompt-bubble" class="prompt-bubble" aria-live="polite"></div>
+        <div id="look-readout" class="look-readout"></div>
+        <div id="sim-dock" class="sim-dock" aria-label="Browser tool simulation">
+          <span>Preview tool</span>
+          <div id="sim-tools" class="sim-tools"></div>
         </div>
-      </section>
-
-      <section data-offline-disabled>
-        <h2>Saves</h2>
-        <ul id="saves"></ul>
-        <div class="row">
-          <button id="create-save-btn">Create test save</button>
-          <button id="refresh-saves-btn">Refresh</button>
-        </div>
-      </section>
-
-      <section data-offline-disabled>
-        <h2>Pause menu</h2>
-        <div class="row">
-          <button id="configure-pause-btn">Configure context</button>
-          <button id="clear-pause-btn">Clear</button>
-        </div>
-        <pre id="pause-result"><em>No pause interaction yet</em></pre>
-      </section>
-
-      <p class="hint">
-        Touch the canvas on Board, or drag in a browser to simulate one piece.
-        Finger = blue, piece (glyph) = pink.
-      </p>
-    </aside>
+      </main>
+    </div>
 
     <script type="module" src="/src/main.ts"></script>
   </body>

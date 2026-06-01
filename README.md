@@ -1,6 +1,10 @@
 # Glow Up Studio
 
-Generated Board Web SDK game scaffold.
+Board-native magical makeover toy using the Mushka Brush, Blow dryer/Nozzle,
+and Wand pieces.
+
+See [docs/GAME_DESIGN_SPEC.md](docs/GAME_DESIGN_SPEC.md) for the full game
+design spec and first playable prototype scope.
 
 ## Layout
 
@@ -16,7 +20,7 @@ Generated Board Web SDK game scaffold.
 - Android display label: `Glow Up Studio`
 - Board app id: `glow-up-studio`
 - APK output path: `Builds/Android/glow-up-studio-debug.apk`
-- Current model path: `android/app/src/main/assets/model.tflite`
+- Current model path: `android/app/src/main/assets/model.tflite` using the Mushka detector model
 
 Android treats the package/application id as the install identity. The display
 label is only the name shown to users.
@@ -43,6 +47,15 @@ adb install Builds/Android/glow-up-studio-debug.apk
 The Android build copies `web/dist` into APK assets by default. Use
 `./scripts/build_android.sh --web-target raw` only for the raw bridge test
 page.
+
+## Prototype Controls
+
+- Brush: soft makeup, glitter, stickers, and face paint on the character's face.
+- Blow dryer/Nozzle: hair lift, wave, curl, volume, straightening, and shine.
+- Wand: sparkles, accessories, hair tint, and Magic Reveal.
+
+Default glyph bindings are Brush `1`, Blow dryer `2`, and Wand `3`. Use the
+in-app Bind buttons on hardware if the Mushka model reports different glyph IDs.
 
 ## Version Control
 

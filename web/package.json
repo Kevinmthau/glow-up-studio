@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Minimal web game scaffold demonstrating the Board Web SDK.",
+  "description": "Board-native magical makeover toy using Mushka Brush, Blow dryer, and Wand pieces.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
