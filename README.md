@@ -59,12 +59,13 @@ in-app Bind buttons on hardware if the Mushka model reports different glyph IDs.
 
 ## Version Control
 
-This generated game is intended to be its own Git repository. The scaffold
-initializes a local repo by default. Create the remote manually when you are
-ready to publish:
+This game is published as a public GitHub repository at
+<https://github.com/Kevinmthau/glow-up-studio>.
+
+To recreate the remote manually with GitHub CLI:
 
 ```bash
-gh repo create glow-up-studio --private --source . --remote origin --push
+gh repo create glow-up-studio --public --source . --remote origin --push
 ```
 
 Without GitHub CLI:
